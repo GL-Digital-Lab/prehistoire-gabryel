@@ -72,40 +72,40 @@
         <line x1="72" y1="72" x2="70" y2="95" stroke="#4a2e1e" stroke-width="6" stroke-linecap="round"/>
       </g>
 
-      <!-- CHASSEUR PRINCIPAL (OMBRE CHINOISE) -->
+      <!-- CHASSEUR PRINCIPAL (retravaillé : volumes + tangentes) -->
       <g transform="translate(400, 190)">
         <!-- Jambe arrière -->
-        <path d="M-6 42 L-8 55 L-12 68 L-14 80 L-16 90 L-14 92 L-10 90 L-8 80 L-6 68 L-4 55 L-2 42" fill="#0d0806"/>
-        <!-- Jambe avant -->
-        <path d="M4 42 L6 55 L8 68 L10 80 L12 88 L14 90 L12 92 L8 90 L6 82 L4 68 L2 55 L0 42" fill="#0d0806"/>
-        <!-- Tronc -->
-        <path d="M-6 40 Q-8 32 -6 24 Q-4 16 0 12 Q4 16 6 24 Q8 32 6 40 L4 45 L-4 45 Z" fill="#0d0806"/>
-        <!-- Tête (profil) -->
-        <path d="M-2 10 Q-4 6 -2 2 Q2 -2 6 0 Q10 2 12 6 Q14 10 12 14 Q10 18 6 20 Q2 22 -2 18 Q-4 14 -2 10 Z" fill="#0d0806"/>
-        <!-- Nez profil -->
-        <path d="M12 6 L16 8 L14 12" fill="#0d0806"/>
-        <!-- Bras arrière (lance) -->
-        <path d="M-6 28 L-12 35 L-18 40 L-22 48" fill="none" stroke="#0d0806" stroke-width="4" stroke-linecap="round"/>
-        <!-- Bras avant -->
-        <path d="M6 28 L12 35 L16 40 L14 42" fill="none" stroke="#0d0806" stroke-width="4" stroke-linecap="round"/>
-        <!-- Lance -->
-        <line x1="-22" y1="48" x2="-60" y2="15" stroke="#0d0806" stroke-width="2.5" stroke-linecap="round"/>
-        <polygon points="-60,15 -66,8 -62,20" fill="#0d0806"/>
+        <path d="M-4 44 C-6 52 -8 62 -10 72 C-11 80 -12 85 -13 88 C-12 89 -10 87 -8 84 C-6 80 -5 74 -4 66 C-3 58 -2 50 -1 44" fill="#0d0806"/>
+        <!-- Jambe avant (portante) -->
+        <path d="M3 44 C4 52 5 62 6 72 C7 80 8 86 9 90 C10 91 11 90 11 87 C10 82 9 76 8 68 C7 60 6 52 5 44" fill="#0d0806"/>
+        <!-- Tronc (volume continu) -->
+        <path d="M-5 40 C-7 32 -5 22 -2 14 C0 8 2 6 4 8 C6 10 8 16 9 24 C10 32 8 38 6 42 C4 44 0 44 -2 42 C-4 42 -5 41 -5 40 Z" fill="#0d0806"/>
+        <!-- Tête (profil, volume naturel) -->
+        <path d="M1 6 C-2 2 -1 -2 2 -4 C5 -6 9 -5 11 -2 C13 0 13 4 11 8 C9 12 6 14 3 12 C1 10 1 8 1 6 Z" fill="#0d0806"/>
+        <!-- Nez -->
+        <path d="M10 -2 L14 0 L12 4" fill="#0d0806"/>
         <!-- Cheveux -->
-        <path d="M-2 4 Q-6 -2 -4 -6 Q0 -8 4 -6 L6 0" fill="#0d0806"/>
+        <path d="M3 2 C1 -4 4 -8 8 -7 C10 -6 10 -3 9 0" fill="#0d0806"/>
+        <!-- Bras avant -->
+        <path d="M8 20 C12 26 15 32 16 38 C16 40 15 41 14 40" fill="none" stroke="#0d0806" stroke-width="3.5" stroke-linecap="round"/>
+        <!-- Bras arrière (lance) -->
+        <path d="M-4 20 C-8 26 -12 32 -15 38" fill="none" stroke="#0d0806" stroke-width="3.5" stroke-linecap="round"/>
+        <!-- Lance -->
+        <line x1="-15" y1="38" x2="-55" y2="8" stroke="#0d0806" stroke-width="2.5" stroke-linecap="round"/>
+        <polygon points="-55,8 -61,2 -57,14" fill="#0d0806"/>
         <!-- Fourrure taille -->
-        <path d="M-8 42 Q-6 48 0 50 Q6 48 8 42 Q6 46 0 47 Q-6 46 -8 42 Z" fill="#0d0806"/>
+        <path d="M-6 40 C-7 44 -4 46 0 47 C4 46 7 44 6 40 C4 42 2 43 0 43 C-2 43 -4 42 -6 40 Z" fill="#0d0806"/>
       </g>
 
-      <!-- DEUXIÈME CHASSEUR (plus petit, fondu) -->
-      <g transform="translate(700, 230)" opacity="0.5">
-        <path d="M-3 22 L-4 30 L-6 38 L-8 44 L-10 50 L-8 51 L-6 48 L-4 40 L-2 32 L0 22" fill="#0d0806"/>
-        <path d="M2 22 L3 30 L4 38 L5 44 L6 50 L7 51 L8 48 L6 40 L4 32 L2 22" fill="#0d0806"/>
-        <path d="M-3 20 Q-4 16 -3 12 Q-2 8 0 6 Q2 8 3 12 Q4 16 3 20 L2 22 L-2 22 Z" fill="#0d0806"/>
-        <circle cx="1" cy="5" r="6" fill="#0d0806"/>
-        <line x1="-3" y1="14" x2="-6" y2="18" stroke="#0d0806" stroke-width="2.5" stroke-linecap="round"/>
-        <line x1="3" y1="14" x2="6" y2="18" stroke="#0d0806" stroke-width="2.5" stroke-linecap="round"/>
-        <line x1="-8" y1="18" x2="-14" y2="12" stroke="#0d0806" stroke-width="1.5" stroke-linecap="round"/>
+      <!-- DEUXIÈME CHASSEUR (fond) -->
+      <g transform="translate(700, 230)" opacity="0.4">
+        <path d="M-2 22 C-3 28 -4 34 -5 40 C-6 44 -7 46 -6 47 C-5 46 -4 44 -3 40 C-2 36 -1 30 0 24" fill="#0d0806"/>
+        <path d="M3 22 C4 28 5 34 6 40 C7 44 8 46 9 47 C8 46 7 44 6 40 C5 36 4 30 3 24" fill="#0d0806"/>
+        <path d="M-2 20 C-3 14 -2 10 0 6 C2 10 3 14 2 20 L1 22 L-1 22 Z" fill="#0d0806"/>
+        <circle cx="0" cy="4" r="5" fill="#0d0806"/>
+        <line x1="-2" y1="12" x2="-5" y2="16" stroke="#0d0806" stroke-width="2.5" stroke-linecap="round"/>
+        <line x1="2" y1="12" x2="5" y2="16" stroke="#0d0806" stroke-width="2.5" stroke-linecap="round"/>
+        <line x1="-5" y1="16" x2="-12" y2="12" stroke="#0d0806" stroke-width="1.5" stroke-linecap="round"/>
       </g>
 
       <!-- FEU (lueur) -->
